@@ -1,0 +1,337 @@
+
+body{
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0;
+    background-color:hsl(24, 26%, 96%);
+}
+
+.firstsection {
+    padding: 2rem;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nom {
+    font-weight: 600;
+    margin-bottom: -0.3rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 3rem;
+    padding-bottom: 2rem;
+}
+
+.container {
+    /* border: 2px solid ; */
+    line-height: 0.5rem;
+    margin-bottom: 2rem;
+    line-height: 15px;
+    
+}
+
+img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.gateau {
+    margin-block: 10px;
+    padding-inline: 5px;
+    /* border: 2px solid red; */
+}
+
+.cart {
+    width: 1rem;
+    margin-inline: 0.5rem;
+    /* border: 2px solid red; */
+}
+
+.add {
+    display: flex;
+    background-color: #fff;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 37px;
+    border: 1px solid rgba(128, 128, 128, 0.575);
+    border-radius: 2rem;
+    position: relative;
+    bottom: 15px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 550;
+    transition:  1s;
+}
+.add:hover{
+    color: red;
+    background-color: rgb(230, 187, 187);
+    box-shadow: 0px 0px 5px;
+    border: 1px solid red;
+}
+.item {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+button {
+    padding-block: 0.3rem;
+}
+
+.nomg {
+    color: grey;
+    margin-bottom: -0.4rem;
+    margin-top: -0.3rem;
+}
+
+.prix {
+    color: hsl(14, 86%, 42%);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.commande {
+    background-color: #fff;
+    border-radius: 0.5rem;
+    padding: 0.1rem 1rem;
+    text-align: center;
+    
+    
+    /* border: 2px solid ; */
+}
+.title{
+margin-bottom: -1rem;
+}
+
+.empty {
+    width: 35%;
+}
+
+.commande p {
+    text-align: center;
+    color: grey;
+}
+
+.title2{
+    color: hsl(14, 86%, 42%) ;
+    font-size: 1.5rem;
+    text-align: start;
+    font-weight: 800;
+}
+
+/**/
+h3{
+    font-size: 12px;
+  text-align: left;
+  color: rgba(27, 27, 27, 0.856);
+  margin-bottom: -0.01rem;
+  padding-bottom: 5px;
+}
+#myoder {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+#myoder span{
+    font-weight:500 ;
+}
+#mycart{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(240, 223, 192, 0.616);
+}
+#mycart button{
+    margin-top: 7px;
+   border: none;
+   background: none;
+}
+#mycart span{
+padding: 0 4px 0 0;
+font-size: 13px;
+color: rgba(129, 111, 111, 0.678);
+font-weight: 500;
+}
+#myspan span:first-of-type{
+color: rgba(255, 0, 0, 0.808);
+font-weight: 600;
+}
+#myspan span:last-of-type{
+color:  rgba(129, 111, 111, 0.966);
+font-weight: 600;
+}
+#myspan span{
+    margin-top: -17px;
+}
+
+#mydelev{
+    background-color:rgba(224, 221, 210, 0.918);
+    text-align: center;
+    border-radius: 8px;
+    padding: 2px 6px;
+    display: flex;
+    justify-content: space-around;
+    width: 96%;
+}
+#mydelev p{
+    padding: 0  0 3px 0;
+   font-size: 10px;
+   text-wrap: nowrap;
+   color: rgba(22, 22, 22, 0.815);
+}
+
+#mytbtn{
+    border: none;
+    background-color: rgb(209, 15, 15);
+    color: white;
+    border-radius: 19px;
+    margin: 20px 0px;
+    padding:  12px 25px;
+    width: 100%;
+}
+@media screen and (min-width: 500px) {
+    .firstsection {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+
+      .container {
+        /* border: 2px solid ; */
+        width: 60%;
+    }
+
+    .containerg {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        /* border: 2px solid red; */
+    }
+
+    .item {
+        width: 100%;
+    }
+
+    .add {
+        text-wrap: nowrap;
+    }
+    .cart {
+    width: 1rem;
+    margin-inline: 0.5rem;
+    /* border: 2px solid red; */
+}
+    .commande {
+        height: 30%;
+        width: 25%;
+        margin-top: 3%;
+    }
+
+    .imgg1 {
+        content: url(./assets/images/image-waffle-tablet.jpg);
+    }
+
+    .imgg2 {
+        content: url(./assets/images/image-creme-brulee-tablet.jpg);
+    }
+
+    .imgg3 {
+        content: url(./assets/images/image-macaron-tablet.jpg);
+    }
+
+    .imgg4 {
+        content: url(./assets/images/image-tiramisu-tablet.jpg);
+    }
+
+    .imgg5 {
+        content: url(./assets/images/image-baklava-tablet.jpg);
+    }
+
+    .imgg6 {
+        content: url(./assets/images/image-meringue-tablet.jpg);
+    }
+
+    .imgg7 {
+        content: url(./assets/images/image-cake-tablet.jpg);
+    }
+
+    .imgg8 {
+        content: url(./assets/images/image-cake-tablet.jpg);
+    }
+
+    .imgg9 {
+        content: url(./assets/images/image-panna-cotta-tablet.jpg);
+    }
+    
+}
+
+
+@media screen and (min-width: 1017px) {
+
+    .firstsection {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .container {
+        /* border: 2px solid ; */
+        width: 60%;
+    }
+
+    .containerg {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        /* border: 2px solid red; */
+    }
+
+    .item {
+        width: 100%;
+    }
+
+    .add {
+        width: 60%;
+        text-wrap: nowrap;
+    }
+
+    .commande {
+       
+        width: 27%;
+    }
+     
+    .imgg1 {
+        content: url(./assets/images/image-waffle-desktop.jpg);
+    }
+
+    .imgg2 {
+        content: url(./assets/images/image-creme-brulee-desktop.jpg);
+    }
+
+    .imgg3 {
+        content: url(./assets/images/image-macaron-desktop.jpg);
+    }
+
+    .imgg4 {
+        content: url(./assets/images/image-tiramisu-desktop.jpg);
+    }
+
+    .imgg5 {
+        content: url(./assets/images/image-baklava-desktop.jpg);
+    }
+
+    .imgg6 {
+        content: url(./assets/images/image-meringue-desktop.jpg);
+    }
+
+    .imgg7 {
+        content: url(./assets/images/image-cake-desktop.jpg);
+    }
+
+    .imgg8 {
+        content: url(./assets/images/image-brownie-desktop.jpg);
+    }
+
+    .imgg9 {
+        content: url(./assets/images/image-panna-cotta-desktop.jpg);
+    }
+}
